@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://nipulsolanki.com/sitemap.xml
+Sitemap: https://nipulsolanki.com/groupon.php?sitemap.xml
